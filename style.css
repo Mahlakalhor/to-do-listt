@@ -1,0 +1,4 @@
+@import "tailwindcss";
+li{
+    border-bottom: 1px solid rgb(104, 104, 104);
+}
